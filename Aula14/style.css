@@ -1,0 +1,6 @@
+.caixa {
+width: 200px;
+height: 200px;
+background: linear-gradient(45deg, #01c929, #02801c);
+border-radius: 10px;
+}

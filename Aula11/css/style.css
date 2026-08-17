@@ -1,0 +1,67 @@
+.item{
+    width: 200px;
+    height: 200px;
+    background-color: brown;
+    margin-left: 25px;
+    position: absolute;
+    animation: circulo 0.5 forwards;
+}
+
+/*.estrela{
+clip-path:polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+)
+};*/
+
+@keyframes circulo {
+  0% {
+    border-radius: 0%;
+    left: 0px;
+  }
+  15% {
+    border-radius: 7%;
+  }
+  30% {
+    border-radius: 14%;
+  }
+  45% {
+    border-radius: 21%;
+  }
+  60% {
+    border-radius: 28%;
+  }
+  75% {
+    border-radius: 35%;
+  }
+  90% {
+    border-radius: 42%;
+  }
+  100% {
+    border-radius: 50%;
+  }
+}
+
+.botao h2{
+    font-family: arial;
+    font-size: 1.2rem;
+    margin: 0px;
+    padding: 15px 20px;
+    border-radius: 6px;
+    background-color: black;
+    color: white;
+    display: inline-block;
+}
+
+.botao{
+    margin: 50px;
+    cursor: pointer;
+}

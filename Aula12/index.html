@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos em formulario</title>
+</head>
+<body>
+   </head>
+<body>
+  <form id="formCadastro">
+    <label>Nome</label>
+    <input type="text" id="nome">
+
+    <br>
+    <br>
+
+    <label>Email</label>
+    <input type="email" id="email">
+
+    <br>
+    <br>
+
+    <label>Curso</label>
+
+    <select id="curso">
+      <option value="">Selecione</option>
+      <option value="frontend">Front-End</option>
+      <option value="backend">Back-End</option>
+    </select>
+
+    <br>
+    <br>
+
+    <button type="submit">Cadastrar</button>
+  </form>
+  
+<P id="mensagem"></P>
+<p id="digitado"></p>
+
+<div id="modal" class="modal">
+      <h2 id="titulo">titulo</h2>
+      <p id="conteudo">paragrafo</p>
+    </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
